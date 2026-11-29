@@ -1,7 +1,7 @@
 url: https://calendar.teapot.ovh
-status: up
-code: 200
-responseTime: 1389
-lastUpdated: 2026-11-29T03:23:50.528Z
+status: down
+code: 401
+responseTime: 750
+lastUpdated: 2026-11-29T18:42:52.038Z
 startTime: 2024-03-31T10:09:11.641Z
 generator: Upptime <https://github.com/upptime/upptime>
