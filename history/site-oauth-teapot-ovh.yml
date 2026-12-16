@@ -1,7 +1,7 @@
 url: https://oauth.teapot.ovh/auth/ldap/login
 status: up
 code: 400
-responseTime: 779
-lastUpdated: 2026-12-15T16:23:38.035Z
+responseTime: 712
+lastUpdated: 2026-12-16T10:05:19.604Z
 startTime: 2026-04-06T17:11:48.860Z
 generator: Upptime <https://github.com/upptime/upptime>
